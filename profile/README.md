@@ -91,7 +91,7 @@ statement, not a current claim.
 | [**OIP v0.6.2**](https://github.com/Oraclizer/oip-spec) | Oracle Interoperability Protocol: versioned messages, admission, retry, responses, state commitment synchronization, and operation semantics | **Public prototype specification and reference code.** Rust and Go implementations, conformance vectors, and explicit model and implementation boundaries. The published v0.5 documentation is retained below. |
 | [**OIP v0.5**](https://docs.oraclizer.io/oip-v05/oip-overview/) | Oracle Interoperability Protocol: message semantics, state transitions, routing, validation, errors, and conformance rules for state-machine implementations | **Published specification, prototype stage.** OIP is a specification; OSS, the Oracle State Synchronizer that performs synchronization under OIP rules, is a separate product in development. |
 | [**RCP**](https://arxiv.org/abs/2603.29278) | Regulatory Compliance Protocol: a regulatory benchmark derived from 31 requirements across 15 global financial regulators | **Published research framework.** RCP organizes the requirements into five principles and defines a shared regulatory-action vocabulary. |
-| [**ERC-8319**](https://github.com/ethereum/ERCs/pull/1848) | Standards Track ERC proposal for the RCP vocabulary and legal-effect semantics | **Proposed to Ethereum.** |
+| [**ERC-8319**](https://eips.ethereum.org/EIPS/eip-8319) | Standards Track ERC for the RCP vocabulary and legal-effect semantics | **ERC standard in Draft status.** Published on the official Ethereum standards site. |
 | [**ERC-TRUST**](https://github.com/Oraclizer/erc-trust) | A thin candidate extension connecting ERC-8319 semantics to typed execution, authorization, outcomes, and receipts | **Public pre-ERC candidate.** The proposed text, reference implementation, and verification evidence are public. |
 
 ## Published research
@@ -189,6 +189,6 @@ corrections are especially useful.
 - Use the repository's structured issue forms for public proof or documentation questions.
 - Report sensitive vulnerabilities through the relevant repository's [security policy](https://github.com/Oraclizer/formal-verification/security/policy), never through a public issue.
 - Read the [OIP v0.6 specification](https://docs.oraclizer.io/oip-v06/oip-overview/) for protocol semantics and conformance scope.
-- Join the public standards discussion for [ERC-8319](https://ethereum-magicians.org/t/erc-8319-regulatory-compliance-protocol/28917).
+- Read [ERC-8319](https://eips.ethereum.org/EIPS/eip-8319), an ERC standard in Draft status, and join the public discussion linked from its page.
 
 General and research inquiries: [jay@oraclizer.io](mailto:jay@oraclizer.io)
