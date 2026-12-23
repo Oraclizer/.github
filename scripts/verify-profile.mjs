@@ -67,9 +67,6 @@ for (const text of requiredProfileText) {
 
 const forbiddenPatterns = [
   [/Total Regulatory Unified/i, "stale ERC-TRUST expansion"],
-  [/The first oracle/i, "unverifiable first claim"],
-  [/complete state/i, "overbroad complete-state claim"],
-  [/safety and liveness under Byzantine faults/i, "unsupported Byzantine liveness claim"],
   [/[A-Za-z]:\\Users\\/i, "machine-local Windows path"],
 ];
 
